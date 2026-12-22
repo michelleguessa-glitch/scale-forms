@@ -77,7 +77,74 @@
 
   <p>A 50% deposit is due upon signing this service agreement. The remaining balance is due when the site is complete and ready to launch. By signing this document you are agreeing that you have fully read and understand the terms and conditions of the services being provided by Scale With Michelle.</p>
 
-  <p><strong>Organization:</strong> <span id="svOrg"></span><br>
+  <h2>Your Information</h2>
+  <label for="org">Business or Organization Name *</label>
+  <input type="text" id="org" autocomplete="organization">
+  <label for="pname">Your Full Legal Name (printed) *</label>
+  <input type="text" id="pname" autocomplete="name">
+  <label for="email">Your Email Address *</label>
+  <input type="email" id="email" autocomplete="email">
+
+  <h2>Choose Your Package</h2>
+  <div class="svc">
+    <label class="card" id="cardStd">
+      <span class="t"><input type="radio" name="svc" id="svcStd" value="Basic">Basic Package</span>
+      <span class="d">$250.00 &middot; a basic one-page interactive website with funnels &middot; 7-10 business day turnaround &middot; 50% deposit ($125.00) due upon signing, remaining balance due when the site is complete and ready to launch.</span>
+    </label>
+    <label class="card" id="cardExp">
+      <span class="t"><input type="radio" name="svc" id="svcExp" value="Three-Page">Three-Page Package</span>
+      <span class="d">$500.00 &middot; a three-page interactive website with funnels, with the pay link set up to receive payments &middot; 7-10 business day turnaround &middot; 50% deposit ($250.00) due upon signing, remaining balance due when the site is complete and ready to launch.</span>
+    </label>
+  </div>
+  <div class="due" id="dueBox">Amount due upon signing: please choose a package above</div>
+
+  <h2>Sign the Agreement</h2>
+  <label>Client Signature — draw in the box *</label>
+  <div id="sigwrap">
+    <canvas id="sigpad" width="760" height="210"></canvas>
+    <div id="sighint">Sign here</div>
+  </div>
+  <div class="rowbtns">
+    <button type="button" class="btn small" id="clearSig">Clear Signature</button>
+  </div>
+  <label for="typed">Type Your Full Legal Name as Your Signature *</label>
+  <input type="text" id="typed">
+  <label for="sdate">Date Signed *</label>
+  <input type="text" id="sdate">
+
+  <div class="agree">
+    <input type="checkbox" id="agreeBox">
+    <span>I have fully read and understand the terms and conditions of the services being provided by Scale With Michelle, and I agree to them by signing this agreement.</span>
+  </div>
+
+  <div class="err" id="errBox"></div>
+  <button type="button" class="btn primary" id="submitBtn">Sign &amp; Submit Agreement</button>
+</div>
+
+<div id="signedView">
+  <div class="okbox noprint">Your signed agreement has been submitted to Scale With Michelle. You can print or save this page now for your records.</div>
+  <div class="paybox noprint">
+    <h2>Complete Your Payment</h2>
+    <p>Your amount due upon signing is <strong><span id="payDue"></span></strong>. Pay now with PayPal:</p>
+    <a class="btn paypal" id="payBtn" href="https://paypal.me/MichelleGuess67" target="_blank" rel="noopener">Pay Now</a>
+    <p style="margin-top:12px">A 3.3% merchant service fee will be added when you pay with PayPal. Your PayPal total is <strong><span id="payTotal"></span></strong>.</p>
+    <p style="text-align:center;margin-top:2px">(<span id="payBreak"></span>)</p>
+    <p style="margin-top:14px">Prefer Zelle? Send <strong><span id="zelleAmt"></span></strong> to <strong>Michelle Guess, 352-279-7883</strong> — no fee.</p>
+  </div>
+  <h1>Web Design Services Agreement</h1>
+  <p class="sub">Scale With Michelle</p>
+
+  <p>Scale With Michelle will design and build an interactive website for the client under the package selected below. Our standard turnaround time is 7-10 business days from receipt of the signed agreement, deposit, and all content and media assets needed to complete the website.</p>
+
+  <p>Our packages include the following:</p>
+  <ul>
+    <li><strong>Basic Package ($250.00):</strong> a basic one-page interactive website with funnels;</li>
+    <li><strong>Three-Page Package ($500.00):</strong> a three-page interactive website with funnels, with the pay link set up to receive payments;</li>
+  </ul>
+
+  <p>A 50% deposit is due upon signing this service agreement. The remaining balance is due when the site is complete and ready to launch. By signing this document you are agreeing that you have fully read and understand the terms and conditions of the services being provided by Scale With Michelle.</p>
+
+  <p><strong>Business or Organization:</strong> <span id="svOrg"></span><br>
   <strong>Package selected:</strong> <span id="svSvc"></span><br>
   <strong>Amount due upon signing:</strong> <span id="svDue"></span></p>
 
